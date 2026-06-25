@@ -300,7 +300,7 @@ const PortfolioHero = () => {
           style={{ y: yWatermark }}
           className="absolute right-0 top-[25%] sm:top-[15%] md:top-[20%] lg:top-[25%] text-[10vw] sm:text-[14vw] md:text-[15vw] lg:text-[16vw] font-black text-white/[0.04] select-none pointer-events-none leading-none"
         >
-          FRONTEND
+          Fullstack
         </motion.div>
 
         <div className="grid lg:grid-cols-12 gap-6 md:gap-8 lg:gap-12 items-start pt-20 sm:pt-10 lg:pt-0">
@@ -314,7 +314,7 @@ const PortfolioHero = () => {
             >
               <span className="w-8 sm:w-10 md:w-12 h-[1px] bg-[#b19777]" />
               <span className="text-primary text-xs md:text-sm tracking-[0.5em] font-semibold uppercase">
-                Frontend Engineer
+                Fullstack Engineer
               </span>
             </motion.div>
 
@@ -327,7 +327,7 @@ const PortfolioHero = () => {
             >
               <span className="block">Expert</span>
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#b19777] to-[#d4c3ab] italic block">
-                Frontend
+                Fullstack
               </span>
               <span className="block">
                 Engineer<span className="text-primary">.</span>
@@ -362,7 +362,7 @@ const PortfolioHero = () => {
               <Link
                 target="_blank"
                 href={
-                  "https://drive.google.com/file/d/1qihwWl9lGAoKnIYbKIAE4FPjozh67mTr/view"
+                  "https://drive.google.com/file/d/1klL7GMOsX_SVrlK3VH_BAJuWCFgZtI_1/view"
                 }
                 className="border px-4 sm:px-6 md:px-8 lg:px-10 py-3 sm:py-4 md:py-5 font-black text-xs sm:text-sm md:text-base tracking-widest border-[#b19777]/40 transition-all hover:border-[#b19777]/80 w-full sm:w-auto text-center"
               >

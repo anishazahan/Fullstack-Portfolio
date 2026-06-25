@@ -13,7 +13,7 @@ const TestimonialSlider = () => {
       name: "Sulesh Lehera",
       role: "Founder",
       content:
-        "An exceptionally skilled frontend developer who excels in creating intuitive and responsive user interfaces. Her attention to detail truly sets her apart.",
+        "An exceptionally skilled Fullstack developer who excels in creating intuitive and responsive user interfaces. Her attention to detail truly sets her apart.",
       image: "/sulesh.webp",
     },
     {
@@ -34,7 +34,7 @@ const TestimonialSlider = () => {
       name: "Shivay Dey",
       role: "Software Engineer",
       content:
-        "Anisha's has a deep understanding of frontend frameworks and design principles. Her ability to bring complex design concepts to life while maintaining top-notch performance makes her an asset to any development team.",
+        "Anisha's has a deep understanding of Fullstack frameworks and design principles. Her ability to bring complex design concepts to life while maintaining top-notch performance makes her an asset to any development team.",
       image: "/Shivay.webp",
     },
   ];

@@ -16,14 +16,17 @@ export const ServicesSection = () => {
   const services = [
     {
       id: "01",
-      title: "Frontend Architecture",
+      title: "Fullstack Architecture",
       icon: <LuCode />,
-      desc: "Designing scalable, maintainable frontend architectures using React and Next.js with TypeScript. Emphasis on modular patterns, domain-driven structure, clean abstractions, and predictable state management using Redux Toolkit, RTK Query, and React Hook Form with validation",
+      desc: "Designing scalable, maintainable Fullstack architectures using React and Next.js with TypeScript,Node.js,Mongoose,Postgres. Emphasis on modular patterns, domain-driven structure, clean abstractions, and predictable state management using Redux Toolkit, RTK Query, and React Hook Form with validation",
       tags: [
         "Scalability",
         "React.js",
         "Next.js",
         "TypeScript",
+        "Express.js",
+        "Mongoose",
+        "Postgres",
         "System Design",
       ],
     },
@@ -104,8 +107,8 @@ export const ServicesSection = () => {
             whileInView={{ opacity: 1 }}
             className="text-gray-500 text-sm max-w-[300px] leading-relaxed mb-2"
           >
-            I provide full lifecycle frontend engineering, ensuring your product
-            is as fast as it is beautiful.
+            I provide full lifecycle fullstack engineering, ensuring your
+            product is as fast as it is beautiful.
           </motion.p>
         </div>
 

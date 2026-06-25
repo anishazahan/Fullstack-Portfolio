@@ -121,10 +121,11 @@ export const AboutSection = () => {
               className="text-gray-400 text-lg leading-relaxed mb-8 border-l-2 border-[#b19777]/30 pl-6"
             >
               I&apos;m Anisha Zahan Hashi. With 3 years of professional
-              expertise in React.js, Next.js, and TypeScript, I specialize in
-              building scalable, high-performance web applications. I&apos;m
-              passionate about creating exceptional user experiences while
-              maintaining clean, maintainable code architecture.
+              expertise in React.js, Next.js, TypeScript,Node.js,Mongoose and
+              Postgres. I specialize in building scalable, high-performance web
+              applications. I&apos;m passionate about creating exceptional user
+              experiences while maintaining clean, maintainable code
+              architecture.
             </motion.p>
 
             <motion.p
@@ -134,7 +135,7 @@ export const AboutSection = () => {
               transition={{ delay: 0.2 }}
               className="text-gray-400 text-sm leading-relaxed"
             >
-              I focus on solving complex frontend challenges, optimizing
+              I focus on solving complex Fullstack challenges, optimizing
               application performance, and implementing industry-leading best
               practices. My commitment is to deliver products that not only meet
               technical requirements but exceed user expectations.
