@@ -98,8 +98,8 @@ const Footer = () => {
               </div>
             </div>
             <p className="text-gray-500 text-sm leading-relaxed my-8 italic">
-              Delivering 100% full service with refined expertise in React,
-              Next.js, and architectural frontend design.
+              Delivering end-to-end web solutions with expertise in React,
+              Next.js, Node.js, and scalable full-stack architecture
             </p>
             <div className="flex gap-4">
               {[
