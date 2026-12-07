@@ -64,7 +64,7 @@ const Footer = () => {
       text: [
         "Collaboration: Project timelines and deliverables are established at the start of our contract.",
         "Intellectual Property: Upon full payment, ownership of the frontend code is transferred to the client.",
-        "Liability: I ensure high-quality, bug-free code but I am not liable for third-party hosting or backend failures.",
+        "Liability: I ensure high quality, bug free code but I am not liable for third-party hosting or backend failures.",
       ],
     },
   };

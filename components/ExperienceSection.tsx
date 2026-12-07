@@ -32,7 +32,7 @@ export const ExperienceSection = () => {
       role: "Frontend Developer Intern",
       period: "Nov 2022 – Jan 2023",
       type: "Internship",
-      desc: "Executed client-based job portal frontend development focusing on responsive UI frameworks and clean code principles.",
+      desc: "Executed client based job portal frontend development focusing on responsive UI frameworks and clean code principles.",
       tech: ["React.js", "Next,js", "Context API", "Sass"],
     },
   ];
@@ -53,7 +53,7 @@ export const ExperienceSection = () => {
             Evolution.
           </h2>
           <p className="text-gray-500 text-sm max-w-[280px] leading-relaxed italic">
-            &quot;Committed to continuous learning and delivering high-quality
+            &quot;Committed to continuous learning and delivering high quality
             user experiences across diverse environments.&quot;
           </p>
         </div>

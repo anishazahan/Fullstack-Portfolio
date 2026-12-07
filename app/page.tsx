@@ -2,6 +2,7 @@
 
 import { AboutSection } from "@/components/AboutSection";
 import ContactSection from "@/components/ContactSection";
+import CurrentlyExploringSection from "@/components/CurrentlyExploringSection";
 import Cursor from "@/components/Cursor";
 import { ExperienceSection } from "@/components/ExperienceSection";
 import Footer from "@/components/Footer";
@@ -43,7 +44,7 @@ export default function Home() {
       <ProgressBar />
       <Navbar />
       <Cursor />
-
+      <CurrentlyExploringSection />
       <AboutSection />
       <ExperienceSection />
       {/* <AwardSection /> */}

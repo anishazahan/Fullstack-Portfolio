@@ -6,7 +6,7 @@ const ImpactSection = () => {
   const impactItems = [
     {
       title: "Current Availability",
-      content: "Open for High-Impact Commercial/SASS Projects",
+      content: "Open for High Impact Commercial/SASS Projects",
       sub: "Remote  Roles",
       icon: <LuZap />,
       size: "md:col-span-8",

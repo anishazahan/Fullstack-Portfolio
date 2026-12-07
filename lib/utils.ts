@@ -181,7 +181,7 @@ export const data = [
       "Data visualization built using Recharts",
       "Sortable data table with ascending and descending indicators on date and price columns",
       "Displays up to 50 records per page for efficient browsing",
-      "Cursor-based pagination using API tokens for high-performance data fetching",
+      "Cursor-based pagination using API tokens for high performance data fetching",
       "Previous and next navigation with proper state management and no page reset issues",
       "Smart caching using SWR with request deduplication and one-minute cache duration",
       "Instant navigation to previously visited pages without refetching",

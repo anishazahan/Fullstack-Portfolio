@@ -7,6 +7,8 @@ import {
   useTransform,
 } from "framer-motion";
 import { Github, Linkedin, Mail, Menu, X } from "lucide-react";
+import { LuBrainCircuit } from "react-icons/lu";
+import { SiDocker, SiNestjs, SiPostgresql } from "react-icons/si";
 import Link from "next/link";
 import React, { useEffect, useRef, useState } from "react";
 
@@ -55,7 +57,7 @@ const FloatingTech = ({
     className="absolute z-0 pointer-events-none hidden lg:block"
     style={{ left: x, top: y }}
   >
-    <div className="bg-[#b19777]/10 border border-[#b19777]/20 backdrop-blur-sm p-4 rounded-2xl flex items-center gap-3 shadow-[0_0_30px_rgba(177,151,119,0.05)]">
+    <div className="bg-[#b19777]/10 border border-[#b19777]/20 backdrop-blur-sm p-4 rounded-sm flex items-center gap-3 shadow-[0_0_30px_rgba(177,151,119,0.05)]">
       {children}
     </div>
   </motion.div>
@@ -163,34 +165,38 @@ const PortfolioHero = () => {
     <div className="relative bg-[#0a0a0a] text-white min-h-screen overflow-hidden selection:bg-[#b19777] selection:text-black">
       {/* --- FLOATING TECH STACK  --- */}
       <FloatingTech x="35%" y="25%" delay={0.5}>
-        <div className="bg-[#007acc] p-1.5 rounded-md text-white font-bold text-xs">
-          TS
+        <div className="bg-[#111] p-1.5 text-[#ea2845]">
+          <SiNestjs size={16} />
         </div>
         <span className="text-[10px] font-bold tracking-widest text-primary">
-          TYPESCRIPT
+          NEST JS
         </span>
       </FloatingTech>
 
       <FloatingTech x="75%" y="15%" delay={0.7}>
-        <div className="bg-white p-1 rounded-full">
-          <div className="bg-black w-4 h-4 rounded-full" />
+        <div className="bg-[#111] p-1.5 text-[#2496ed]">
+          <SiDocker size={16} />
         </div>
         <span className="text-[10px] font-bold tracking-widest text-primary">
-          NEXT JS
+          DOCKER
         </span>
       </FloatingTech>
 
       <FloatingTech x="40%" y="81%" delay={0.9}>
-        <div className="text-[#764abc] font-bold">●</div>
+        <div className="bg-[#111] p-1.5 text-[#336791]">
+          <SiPostgresql size={16} />
+        </div>
         <span className="text-[10px] font-bold tracking-widest text-primary">
-          REDUX TOOLKIT
+          POSTGRESQL
         </span>
       </FloatingTech>
 
       <FloatingTech x="65%" y="70%" delay={1.1}>
-        <div className="text-primary font-bold">⚡</div>
+        <div className="bg-[#111] p-1.5 text-violet-400">
+          <LuBrainCircuit size={16} />
+        </div>
         <span className="text-[10px] font-bold tracking-widest text-primary">
-          RTK QUERY
+          RAG / LLM
         </span>
       </FloatingTech>
 

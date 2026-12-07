@@ -171,6 +171,10 @@ const ContactSection = () => {
                   },
                   { icon: <LuGithub />, url: "https://github.com/anishazahan" },
                   { icon: <FaWhatsapp />, url: "https://wa.me/+8801301902371" },
+                  {
+                    icon: <LuMail />,
+                    url: "https://mail.google.com/mail/?view=cm&fs=1&to=anishazahan13@gmail.com",
+                  },
                 ].map((social, i) => (
                   <a
                     key={i}

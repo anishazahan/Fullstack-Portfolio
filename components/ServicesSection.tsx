@@ -18,7 +18,7 @@ export const ServicesSection = () => {
       id: "01",
       title: "Fullstack Architecture",
       icon: <LuCode />,
-      desc: "Designing scalable, maintainable Fullstack architectures using React and Next.js with TypeScript,Node.js,Mongoose,Postgres. Emphasis on modular patterns, domain-driven structure, clean abstractions, and predictable state management using Redux Toolkit, RTK Query, and React Hook Form with validation",
+      desc: "Designing scalable, maintainable Fullstack architectures using React and Next.js with TypeScript,Node.js,Mongoose,Postgres. Emphasis on modular patterns, domain driven structure, clean abstractions, and predictable state management using Redux Toolkit, RTK Query, and React Hook Form with validation",
       tags: [
         "Scalability",
         "React.js",
@@ -32,9 +32,9 @@ export const ServicesSection = () => {
     },
     {
       id: "02",
-      title: "High-Performance Web",
+      title: "High Performance Web",
       icon: <LuActivity />,
-      desc: "Building blazing-fast web applications optimized for Core Web Vitals and Lighthouse scores. Leveraging SSR, ISR, dynamic imports, memoization, advanced caching strategies, and API optimization to deliver exceptional performance at scale.",
+      desc: "Building blazing fast web applications optimized for Core Web Vitals and Lighthouse scores. Leveraging SSR, ISR, dynamic imports, memoization, advanced caching strategies, and API optimization to deliver exceptional performance at scale.",
       tags: ["Performance", "SEO", "Web Vitals", "Optimization"],
     },
     {
@@ -62,7 +62,7 @@ export const ServicesSection = () => {
       id: "05",
       title: "Advanced Animations & Micro-Interactions",
       icon: <LuSparkles />,
-      desc: "Enhancing user experience with smooth, high-performance animations using Framer Motion,GSAP and CSS transitions. Implementing layout animations, gesture-based interactions, shared element transitions, and subtle micro-interactions without sacrificing performance.",
+      desc: "Enhancing user experience with smooth, high performance animations using Framer Motion,GSAP and CSS transitions. Implementing layout animations, gesture-based interactions, shared element transitions, and subtle micro-interactions without sacrificing performance.",
       tags: ["Framer Motion", "GSAP", "Micro Interactions", "UX Motion"],
     },
 
